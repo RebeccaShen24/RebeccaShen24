@@ -28,7 +28,7 @@
 
 ### 課程作業與專題索引
 
-| 週次／進度 | 主題 / Repository | 主要方法與工具 | 說明 |
+| 單元 | 主題 / Repository | 主要方法與工具 | 說明 |
 | :--- | :--- | :--- | :--- |
 | 維度縮減 & 支援向量機 | [Breast-cancer-pca-lda-svm](https://github.com/RebeccaShen24/Breast-cancer-pca-lda-svm) | PCA（前 5 主成分）+ LDA / QDA / Linear & RBF SVM（RStudio） | WDBC 分類分析報告（PDF）；四模型準確率 0.983，QDA 與 Linear SVM 漏判最少（FN = 1） |
 | 類神經網路 | [Breast_Cancer](https://github.com/RebeccaShen24/Breast_Cancer) | Logistic Regression + ANN、ROC 與閾值調整（RStudio） | 乳癌良惡性分類主程式，與 PCA/SVM 報告各自獨立 |
