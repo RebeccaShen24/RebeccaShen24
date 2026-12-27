@@ -30,12 +30,13 @@
 
 | 類別 | 主題 / Repository | 主要方法與工具 | 說明 |
 | :--- | :--- | :--- | :--- |
-| 分類與降維 | [Breast_Cancer](https://github.com/RebeccaShen24/Breast_Cancer) | PCA + LDA / QDA / Linear & RBF SVM（RStudio） | 乳癌良惡性分類與錯誤型態分析 |
-| 樹模型系列 | [Decision-tree-baseball](https://github.com/RebeccaShen24/Decision-tree-baseball) / [Random-Forest-Baseball](https://github.com/RebeccaShen24/Random-Forest-Baseball) / [XGBoost-Baseball](https://github.com/RebeccaShen24/XGBoost-Baseball) | Decision Tree / RF / XGBoost（RStudio） | 棒球資料樹狀模型實驗 |
-| 迴歸分析 | [diabetes_progression](https://github.com/RebeccaShen24/diabetes_progression) | 迴歸模型比較 | 糖尿病進展分析 |
-| 深度學習（W12） | 模擬 CGM 血糖預測 | SimpleRNN / GRU / LSTM、多變量輸入（Colab） | 視窗長度與多變量比較 |
-| 時間序列（W15） | CO2 濃度預測比較 | Naive / Seasonal Naive / Drift / SARIMA / LSTM（Colab） | 多步與一步預測、組合預測 |
-| **自主資料分析** | **臺北市景點月度參觀人次預測** | 定態檢定、SARIMA vs. 基準比較（Colab / Tableau） | 含 0 值處理規則與外部衝擊限制 |
+| 分類與機率校準 | [Breast_Cancer](https://github.com/RebeccaShen24/Breast_Cancer) | Logistic Regression + ANN、ROC 與閾值調整（RStudio） | 乳癌良惡性分類主程式，與 PCA/SVM 報告各自獨立 |
+| 分類與降維 | [Breast-cancer-pca-lda-svm](https://github.com/RebeccaShen24/Breast-cancer-pca-lda-svm) | PCA（前 5 主成分）+ LDA / QDA / Linear & RBF SVM（RStudio） | WDBC 分類分析報告（PDF）；四模型準確率 0.983，QDA 與 Linear SVM 漏判最少（FN = 1） |
+| 樹模型系列 | [Decision-tree-baseball](https://github.com/RebeccaShen24/Decision-tree-baseball) / [Random-Forest-Baseball](https://github.com/RebeccaShen24/Random-Forest-Baseball) / [XGBoost-Baseball](https://github.com/RebeccaShen24/XGBoost-Baseball) | CART（`rpart`）/ RF（`mtry`、OOB MSE、`Batcr`）/ XGBoost（OHE、`max_depth`）（RStudio） | 棒球資料樹狀模型實驗；`Decision-tree-baseball` 誠實揭露 `fit1`/`fit2` 切分與評估限制 |
+| 迴歸分析 | [diabetes_progression](https://github.com/RebeccaShen24/diabetes_progression) | ANN 驗證選模與殘差分析（RStudio） | 糖尿病病程進展分析 |
+| 深度學習（W12） | [Simulated-cgm-glucose-forecast](https://github.com/RebeccaShen24/Simulated-cgm-glucose-forecast) | SimpleRNN / GRU / LSTM vs. Naive（Colab） | 教學用模擬 CGM 30 分鐘血糖預測（14 天、5 分鐘取樣）；測試集以 `GRU` 最佳（RMSE 11.4） |
+| 時間序列（W15） | [Mauna-loa-co2-forecast](https://github.com/RebeccaShen24/Mauna-loa-co2-forecast) | SARIMA / LSTM / Naive / Drift / Seasonal Naive（Colab） | Mauna Loa CO₂ 月平均預測，含 24 期與 60 期測試集比較 |
+| **自主資料分析** | **[Taipei-attractions-forecast](https://github.com/RebeccaShen24/Taipei-attractions-forecast)** | `SARIMA(0, 1, 2)(0, 1, 1)12` vs. 基準與遞迴式 LSTM（Colab） | 以 `a04001201_2124008128.csv` 轉出之 `taipei_zoo_monthly.csv`（346 期）為例；測試期 RMSE 36,227.854、Ljung–Box $p = 0.138$ |
 
 > **資料倫理與限制說明**：本頁面展示之專案皆不使用個人敏感資料，教學與模擬資料均清楚標示來源與限制。
 
