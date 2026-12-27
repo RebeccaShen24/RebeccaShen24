@@ -41,4 +41,3 @@
 
 ### 聯絡方式
 - Email：frzydxtd@gmail.com
-- Phone number：0906-807-649
